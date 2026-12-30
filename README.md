@@ -1,8 +1,13 @@
-# 稻城亚丁 · 中国山岳三维志
+# 稻城亚丁 · 中国山岳三维志 ｜ Daocheng Yading
 
-[在线游览](https://ironadd.github.io/daocheng-yading-3d/) · [下载 Blender 和 GLB](https://github.com/ironadd/daocheng-yading-3d/releases/latest/download/daocheng-yading-3d-models.zip) · [地形数据许可](public/DATA.txt)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/daocheng-yading-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/daocheng-yading-3d/releases/latest/download/daocheng-yading-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![从洛绒牛场沿贡嘎河望向央迈勇的场景渲染](docs/preview.jpg)
+从洛绒牛场看央迈勇雪顶，沿林间栈道走向珍珠海。<br>
+[Walk through Luorong Pasture](https://ironadd.github.io/daocheng-yading-3d/#luorong/walk/1/0) and look upstream past the grazing yaks to the snow peaks. A second trail leads through the woods from Chonggu Temple to Pearl Lake.
+
+[![从洛绒牛场沿贡嘎河望向央迈勇的场景渲染](docs/preview.jpg)](https://ironadd.github.io/daocheng-yading-3d/)
+
+[地形数据许可](public/DATA.txt)
 
 在洛绒牛场看牦牛沿着贡嘎河吃草，顺着水流向上游眺望，央迈勇的雪顶就在谷地尽头。北面的冲古寺有藏式白墙和鎏金屋顶。沿林中栈道走到珍珠海，可以隔着深绿色的湖面看仙乃日。另一段山路通往浅蓝色的牛奶海，越过岩脊便能看到颜色更深的五色海。
 
@@ -59,3 +64,21 @@ blender -b --factory-startup -P tools/blender_scene.py -- --glb exports/daocheng
 ## 许可
 
 原创代码与自建模型采用 [MIT](LICENSE)。Three.js 许可见 [THREE-LICENSE.txt](public/THREE-LICENSE.txt)。高程数据和含有地形的模型适用 [Copernicus 数据条款](public/DATA.txt)，再分发时请保留数据来源、许可和免责说明。
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/siguniangshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/siguniangshan.webp" alt="四姑娘山 · Mount Siguniang"><br><strong>四姑娘山</strong><br><sub>Mount Siguniang</sub></a><br><a href="https://github.com/ironadd/siguniangshan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/gonggashan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/gonggashan.webp" alt="贡嘎山 · Mount Gongga"><br><strong>贡嘎山</strong><br><sub>Mount Gongga</sub></a><br><a href="https://github.com/ironadd/gonggashan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/meilixueshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/meilixueshan.webp" alt="梅里雪山 · Meili Snow Mountains"><br><strong>梅里雪山</strong><br><sub>Meili Snow Mountains</sub></a><br><a href="https://github.com/ironadd/meilixueshan-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
